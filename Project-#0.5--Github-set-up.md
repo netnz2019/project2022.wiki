@@ -16,5 +16,10 @@ In the shared project:
 * Download github desktop from https://desktop.github.com/
 * Sign into to github on your browser
 * [Use these instructions](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/adding-and-cloning-repositories/cloning-a-repository-from-github-to-github-desktop) to clone the 'remote' Github.com repository that has been shared with you.
+* Think carefully about where you will keep this project.
 * Do not change the folder location of the repository or it will break!
+
+### Create a Netbeans project
+* Create a new Netbeans project - as for previous Swing projects, but ensure the project is located in the folder that you used when cloning the shared Github project using Github Desktop.
+
 
