@@ -15,4 +15,6 @@ In the shared project:
  ### Download and install Github Desktop
 * Download github desktop from https://desktop.github.com/
 * Sign into to github on your browser
+* [Use these instructions](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/adding-and-cloning-repositories/cloning-a-repository-from-github-to-github-desktop) to clone the 'remote' Github.com repository that has been shared with you.
+* Do not change the folder location of the repository or it will break!
 
