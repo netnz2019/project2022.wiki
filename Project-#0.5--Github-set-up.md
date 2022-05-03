@@ -21,5 +21,11 @@ In the shared project:
 
 ### Create a Netbeans project
 * Create a new Netbeans project - as for previous Swing projects, but ensure the project is located in the folder that you used when cloning the shared Github project using Github Desktop.
+* New files associated with the project should appear in the chosen folder.
+* When you make changes in Netbeans, use Github Desktop to do a commit. You need to complete the fields below before you do a commit.
+![sc1](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-05-04%2011-41-42.png)
+* All this so far has been working with your local repository. To do a remote push, simply click on push origin. ![sc2](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-05-04%2011-42-00.png)
+
+
 
 
