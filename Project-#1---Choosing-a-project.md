@@ -16,6 +16,11 @@ A good project idea:
 In my experience, poor project ideas tend to be ones that are too complex, or with stakeholders that are difficult to get hold of or communicate with.
 
 ### For you to do:
-* In your Github site, create a new wiki page called Brief. In this page, complete the following:
-1. dasd
-1. sdfdsdf
+* In your Github site, create a new wiki page called Brief. In this page, outline the following:
+* who your stakeholders are
+what the purpose of the programme is (quite a bit of detail needed here)
+* what the data inputs are
+* what the data outputs are
+* what the data storage will look like
+
+Sketch some GUI's (on paper) and include them as images in your brief.
