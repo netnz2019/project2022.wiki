@@ -17,13 +17,13 @@ Your program:
 * uses third party or non-core API, library or framework
 * uses complex data structures (e.g. stacks, queues, trees).
 
-### All of:
+**All of:**
 * Code is set out clearly
 * Code methods are well named
 * Code has comments at a class level (for function/behaviour)
 * Program is tested and debugged including expected and boundary data (screencast) ideally no more than 3 minutes
 
-### Project:
+**Project:**
 
 
 Log includes:
