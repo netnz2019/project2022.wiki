@@ -37,7 +37,7 @@ Log includes:
 * Use code versioning (github) - screenshots
 * Incorporated user feedback (show where this happened( - write 1 para)
 
-Relevant implications at least 3, better if 4(x3 or 4 1 paragraph each)
+Relevant implications at least 3, better if 4(x3 or 4 1 paragraph each) [(more details here).](https://github.com/netnz2019/project2022/wiki/Relevant-implications)
 > * legal issues
 > * ethical issues
 > * issues relating to intellectual property
