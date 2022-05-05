@@ -22,6 +22,7 @@ Your program:
 * Code methods are well named
 * Code has comments at a class level (for function/behaviour)
 * Program is tested and debugged including expected and boundary data (screencast) ideally no more than 3 minutes
+* Note - boundary cases need to be there for M or above free text input is a good example).
 
 **Project:**
 
