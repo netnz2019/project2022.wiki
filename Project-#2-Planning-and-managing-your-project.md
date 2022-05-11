@@ -4,10 +4,16 @@
 Once you have had your project topic written up as a brief and approved by your teacher, you are ready to plan, make and manage your project. Software projects can often be very complex and often over run on time. Managing them well is important. The following strategies will help you.
 
 ## Be Agile
+![agile](https://github.com/netnz2019/project2022/blob/main/devops-g03a4fa5b6_640.png)
 
-The key idea here is to break your project down into very small parts, make a single part, test it with your stakeholder, get their feedback, act on it, make some more and improve, test again, get feedback, make & improve…. Until the project is completed.  Note how you DO NOT finish your project and then give it to your stakeholder for the first time. You should aim to have at least 4 cycles of development with your stakeholder - and meet with them every 2 weeks. This is called an agile development method, (agile because it responds to the stakeholder feedback right through the development process).
+The key idea here is to break your project down into very small parts, make a single part, test it with your **stakeholder**, get their **feedback**, act on it, make some more and **improve**, **test** again, get **feedback**, make & **improve**…. Until the project is completed.
+
+Note how you DO NOT finish your project and then give it to your stakeholder for the first time.
+
+You should aim to have **at least 4 cycles of development** with your stakeholder - and meet with them every 2 weeks. This is called an agile development method, (agile because it responds to the stakeholder feedback right through the development process).
 
 ## Use Kanban
+![kanban](https://github.com/netnz2019/project2022/blob/main/kanban-gb8a75910d_640.jpg)
 
 The kanban board (explained below) is a really good way to help you manage the development process. It can be done using Github projects (GHP). Using project management tools is required for the project standard.
 
