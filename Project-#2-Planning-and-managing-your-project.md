@@ -25,18 +25,16 @@ The kanban board (explained below) is a really good way to help you manage the d
 
 There is a particularly useful feature of Github called issues. When you find a problem with your code that needs fixing, create a issue for it. This is create a new item in your Kanban board. The use of issues in Github as part of Kanban is [explained well here.](https://youtu.be/YVFa5VljCDY)
 
+## Think things through
 
-A good project idea:
-* Is relevant to you
-* Solves a genuine problem for a stakeholder
-* Has an easily accessible stakeholder
-* Has a very small list of essential features (just the bare minimum to get it working)
-* Has a larger list of non-essential features
-* Is capable of “ticking off’ the assessment criteria
-* Is realistically capable of being completed in the time available
-* Is doable by you!
+![problem](https://github.com/netnz2019/project2022/blob/main/woman-g923716b9e_640.jpg)
 
-In my experience, poor project ideas tend to be ones that are too complex, or with stakeholders that are difficult to get hold of or communicate with.
+Programming involves a lot of thinking. Designing GUI's is reasonably straightforward. A paper GUI will help you think about your data, what is stored, what calculations need to be done and what variables are required. Changing a GUI is easy. Changing your data structure and how the different classes, files and variable interact is very difficult once you have committed to a particular way of solving your problem. Discuss and explain how you will store your data with me and your classmates.
+
+## Commit your code regularly to Github
+
+This is the big one - it takes a while to understand this. Github will store your code once you push it to your remote repository (ie on the web). Github Desktop does the same as Gihub, but on your desktop (which is not as useful or safe). You need to commit (i.e. save) your work using Github Desktop and then push it to the remote repository (Github web site) at least at the end of every coding session or even before if you complete a small section of work. Your commits (in Github web site) will look like this - there should many of them (eventually).
+![gh commit](https://github.com/netnz2019/project2022/blob/main/Screenshot%20from%202022-05-12%2010-47-44.png)
 
 ### For you to do:
 * In your Github site, create a new wiki page called Brief. In this page, outline the following:
