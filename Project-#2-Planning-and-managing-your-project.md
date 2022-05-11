@@ -7,11 +7,12 @@ Once you have had your project topic written up as a brief and approved by your 
 
 The key idea here is to break your project down into very small parts, make a single part, test it with your stakeholder, get their feedback, act on it, make some more and improve, test again, get feedback, make & improve…. Until the project is completed.  Note how you DO NOT finish your project and then give it to your stakeholder for the first time. You should aim to have at least 4 cycles of development with your stakeholder - and meet with them every 2 weeks. This is called an agile development method, (agile because it responds to the stakeholder feedback right through the development process).
 
-Use Kanban
+## Use Kanban
 
 The kanban board (explained below) is a really good way to help you manage the development process. It can be done using Github projects (GHP). Using project management tools is required for the project standard.
 
 [Kanban 101 - What is Kanban?](https://www.youtube.com/watch?v=jf0tlbt9lx0)
+
 [What is a Kanban board?](https://youtu.be/Bcid33tgq8A)
  
 
