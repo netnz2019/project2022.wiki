@@ -21,6 +21,10 @@ The kanban board (explained below) is a really good way to help you manage the d
 
 [What is a Kanban board?](https://youtu.be/Bcid33tgq8A)
  
+## Use issues to track problems and manage your Kanban board
+
+There is a particularly useful feature of Github called issues. When you find a problem with your code that needs fixing, create a issue for it. This is create a new item in your Kanban board. The use of issues in Github as part of Kanban is [explained well here.](https://youtu.be/YVFa5VljCDY)
+
 
 A good project idea:
 * Is relevant to you
