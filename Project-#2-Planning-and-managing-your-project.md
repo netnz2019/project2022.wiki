@@ -44,9 +44,12 @@ The assessment requires you to create a log of your work. This will work best if
 * Screenshots from your issue tracker
 * Notes from meeting your stakeholder
 * Thoughts about problems and solutions
+* What programming you did
 * What testing you did
 
 Screenshots should be accompanied with an explanation of what the screenshot is showing.
+
+Organise your log by data - horizontal rules will be useful here, as well as headings (h1,2,3).
 
 Your log will show the story of your project - warts and all!
 
