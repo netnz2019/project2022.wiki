@@ -36,12 +36,21 @@ Programming involves a lot of thinking. Designing GUI's is reasonably straightfo
 This is the big one - it takes a while to understand this. Github will store your code once you push it to your remote repository (ie on the web). Github Desktop does the same as Gihub, but on your desktop (which is not as useful or safe). You need to commit (i.e. save) your work using Github Desktop and then push it to the remote repository (Github web site) at least at the end of every coding session or even before if you complete a small section of work. Your commits (in Github web site) will look like this - there should many of them (eventually).
 ![gh commit](https://github.com/netnz2019/project2022/blob/main/Screenshot%20from%202022-05-12%2010-47-44.png)
 
-### For you to do:
-* In your Github site, create a new wiki page called Brief. In this page, outline the following:
-* who your stakeholders are
-* what the purpose of the programme is (quite a bit of detail needed here)
-* what the data inputs are
-* what the data outputs are
-* what the data storage will look like
+## Create a log of your work
 
-Sketch some GUI's (on paper) and include them as images in your brief.
+The assessment requires you to create a log of your work. This will work best if you create one wiki page (call it log) and regularly update it with:
+* Screenshots from your commits
+* Screenshots from your Kanban board
+* Screenshots from your issue tracker
+* Notes from meeting your stakeholder
+* Thoughts about problems and solutions
+
+Screenshots should be accompanied with an explanation of what the screenshot is showing.
+
+Your log will show the story of your project - warts and all!
+
+## For you to do:
+* Create a log wiki for your project
+* Create an automated Kanban board for your project
+* Use the Netbeans project from last week to test a few commits and push/pull from Github.
+* Once you have the go ahead from me - that your project is OK - meet with your stakeholder and start your project. The first item will probably be a write up of your meeting in your log, and then on to thinking about your data structure - put this in your log as well. If you want to draw a data structure then taking a photo and adding that as an image yo your wiki is fine. The image may need to be re-sized.
