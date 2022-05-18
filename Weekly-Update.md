@@ -6,6 +6,8 @@ This weekly update will be used to record thoughts, tips, reminders and deadline
 
 ## 19 May 2022
 
+I have made an [example log file](https://github.com/netnz2019/project2022/wiki/Example-log) - use this to create a good structure for you log.
+
 Update on where people are at:
 
 1. Some of you have made a great start.
