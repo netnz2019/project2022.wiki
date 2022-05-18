@@ -1,0 +1,39 @@
+# Introduction
+
+This weekly update will be used to record thoughts, tips, reminders and deadlines as you complete your project. I will refer to it in my emails to you, but it is available for you to refer to anytime.
+
+***
+
+## 19 May 2022
+
+Update on where people are at:
+
+1. Some of you have made a great start.
+1. Some of you have decided on your project and are now just starting, having written an acceptable brief.
+1. Some of you are yet to write a brief.
+1. A few of you have not yet decided on a project.
+
+From my point of view, this range of progress is usual, but those in groups 3 & 4 need to make progress asap.
+
+I am setting up regular meetings with everyone so that we can discuss your project. These meetings:
+* Allow me to check your progress
+* Allow me to give advice and guidance so that you don't go down a dead-end rabbit-hole of wrongness!
+* Allow you to ask any questions you may have
+
+Please look out for an invite from me.
+
+### Clarifications
+
+To be an acceptable project, you need somewhere you can test acceptable, boundary and unacceptable inputs. E.g. if a user needs to input a number between 1 and 50:
+* Any number between 1 and 50 is acceptable e.g. 2 or 49
+* The numbers 1 and 50 are boundary (on the edge) as are 0 and 51. You should test all 4 of these, 1 and 50 should be accepted and 0 and 51 rejected.
+* numbers outside the range 0 - 51 should always be rejected (as well as 0 and 51)
+
+You should test acceptable, boundary and unacceptable inputs.
+
+If your project does not have numerical inputs similar to the example above, an easy and useful way of incorporating this idea is checking the length of String inputs:
+* A String input will usually have an expected valid range of length
+* It will always be of length 1  - possibly more depending on the context
+* You will need to decide a valid maximum length
+
+Testing of acceptable, boundary and unacceptable length Strings can then be coded.
