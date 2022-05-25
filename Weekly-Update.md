@@ -3,6 +3,11 @@
 This weekly update will be used to record thoughts, tips, reminders and deadlines as you complete your project. I will refer to it in my emails to you, but it is available for you to refer to anytime.
 
 ***
+## 26 May 2022
+
+Note: Next week I am in Auckland and have a very busy Thursday and Friday. I know that I cannot make the Thursday lesson (I have an unavoidable meeting then), nor anytime on the Friday either. I am thinking that I will run next week asynchronously.
+
+***
 
 ## 19 May 2022
 
