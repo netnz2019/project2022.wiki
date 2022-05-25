@@ -22,5 +22,7 @@ In my experience, poor project ideas tend to be ones that are too complex, or wi
 * what the data inputs are
 * what the data outputs are
 * what the data storage will look like
+* what the essential features are
+* what the nice to have features are
 
 Sketch some GUI's (on paper) and include them as images in your brief.
