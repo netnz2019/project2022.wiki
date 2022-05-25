@@ -5,6 +5,13 @@ This weekly update will be used to record thoughts, tips, reminders and deadline
 ***
 ## 26 May 2022
 
+It is great to see the progress that many of you are making. I am actively trying to meet regularly with each of you to help you keep on track. This is also your responsibility - get in touch with me as soon as you become "stuck".  This is especially important during the planning stage of your project.
+
+Other sources of help include:
+* The whole of the internet - especially Youtube, java documentation, and searching through [Stachoverflow](https://stackoverflow.com).
+* Posting an issue on [this project's Issue Tracker](https://github.com/netnz2019/project2022/issues). I have invited all of you to this project - it will act as a kind of meta-project for your project.
+* Posting an issue on your own issue tracker - which will also update me via email.
+
 Note: Next week I am in Auckland and have a very busy Thursday and Friday. I know that I cannot make the Thursday lesson (I have an unavoidable meeting then), nor anytime on the Friday either. I am thinking that I will run next week asynchronously.
 
 ***
