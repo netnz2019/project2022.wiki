@@ -25,6 +25,9 @@ Here are some general guidelines about what is authentic or not.
 * Copying large chunks of code and substituting the names of variables to suit your project
 * Other people actually typing your code in!
 
+Stacks, Queues and Trees
+
+I have made a page that [outlines different data collections](https://github.com/tstorrnetnz/teaching2022/wiki/Stacks,-Queues-and-Trees) that may be useful to some of  you.
 
 Note: Next week I am in Auckland and have a very busy Thursday and Friday. I know that I cannot make the Thursday lesson (I have an unavoidable meeting then), nor anytime on the Friday either. I am thinking that I will run next week asynchronously.
 
