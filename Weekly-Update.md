@@ -9,12 +9,18 @@ After last week's interruption (I was in Auckland) I am actively trying to meet 
 
 ### Top Tip!
 
-One of the things required for higher grades (in the project assessment) is to show how feedback from your stakeholder led to an improved outcome for your project. This is different from fixing bugs. Fixing bugs is when something that **does not work as intended** is changed so **that it works as intended**.
+One of the things required for higher grades (in the project assessment) is to show how feedback from your stakeholder led to an improved outcome for your project. 
 
-Improvements are when you get feedback from your stakeholder to change the program for the better. Examples of this include:
+_This is different from fixing bugs. Fixing bugs is when something that **does not work as intended** is changed so **that it works as intended**._
+
+Improvements are when you get feedback from your stakeholder to change the program for the better.
+
+Examples of this include:
 * Getting feedback on a GUI and changing it to their approval
 * Changing the output format of a csv file so that it is easier to read.
 * Adding additional functionality that modifies existing functionality.
+
+Make sure you include any examples of stakeholder feedback improving functionality in your log - this is critical if you are to get a higher grade.
 
 ***
 ## 26 May 2022
