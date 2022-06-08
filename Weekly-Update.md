@@ -2,6 +2,20 @@
 
 This weekly update will be used to record thoughts, tips, reminders and deadlines as you complete your project. I will refer to it in my emails to you, but it is available for you to refer to anytime.
 
+## 9 June 2022
+After last week's interruption (I was in Auckland) I am actively trying to meet with each of you to monitor your progress. I have updated my project tracker. As you can see, some of you need to meet with me urgently. If you have a red label against your name, you need to make progress urgently. Orange indicates that I am expecting more progress very soon. Please ensure that you turn up for any scheduled meetings with me.
+
+![board](https://github.com/netnz2019/project2022/blob/main/Screenshot%20from%202022-06-09%2011-20-29.resized.png)
+
+### Top Tip!
+
+One of the things required for higher grades (in the project assessment) is to show how feedback from your stakeholder led to an improved outcome for your project. This is different from fixing bugs. Fixing bugs is when something that **does not work as intended** is changed so **that it works as intended**.
+
+Improvements are when you get feedback from your stakeholder to change the program for the better. Examples of this include:
+* Getting feedback on a GUI and changing it to their approval
+* Changing the output format of a csv file so that it is easier to read.
+* Adding additional functionality that modifies existing functionality.
+
 ***
 ## 26 May 2022
 
