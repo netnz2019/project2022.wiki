@@ -2,6 +2,17 @@
 
 This weekly update will be used to record thoughts, tips, reminders and deadlines as you complete your project. I will refer to it in my emails to you, but it is available for you to refer to anytime.
 
+## 16 June 2022
+We are now into the routine of individual meetings with each of you to ensure you are progressing well, with a group sharing session during the lesson where I share any reminders and tips.
+
+### Top Tip!
+Most of you will probably be quite new to using Github wiki for writing. To use the advanced formatting features, [use this cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet), or [this more detailed introduction to Github writing](https://docs.github.com/en/get-started/writing-on-github).
+
+
+
+***
+
+
 ## 9 June 2022
 After last week's interruption (I was in Auckland) I am actively trying to meet with each of you to monitor your progress. I have updated my project tracker. As you can see, some of you need to meet with me urgently. If you have a red label against your name, you need to make progress urgently. Orange indicates that I am expecting more progress very soon. Please ensure that you turn up for any scheduled meetings with me.
 
