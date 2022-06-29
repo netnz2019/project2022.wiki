@@ -1,4 +1,10 @@
 # Introduction
+## 30 June 2022
+We have **4 school weeks and 6 actual weeks** including the term holidays before your projects should be complete. This time will go quickly. It is essential you prioritise this work! We are now into the routine of individual meetings with each of you to ensure you are progressing well, with a group sharing session during the lesson where I share any reminders and tips. Don't forget that you should contact me for advice as soon as you need it.
+
+### Top Tip!
+Many of you are wanting to include bar charts, line graphs or pie charts in your program as a way of displaying data. [This page describes how to install and use JFreechart](https://github.com/tstorrnetnz/teaching2022/wiki/Create-Charts-using-JFreeChart) - the best option for this. I recommend learning how to use it separately before incorporating it into your project. I made this nice chart. ![pie chart](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-06-30%2009-58-51.png) It did take me a while to figure it out - but the code was quite simple in the end!
+
 ## 23 June 2022
 We have **5 school weeks and 7 actual weeks** including the term holidays before your projects should be complete. This time will go quickly. It is essential you prioritise this work! We are now into the routine of individual meetings with each of you to ensure you are progressing well, with a group sharing session during the lesson where I share any reminders and tips. Don't forget that you should contact me for advice as soon as you need it.
 
