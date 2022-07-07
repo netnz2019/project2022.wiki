@@ -3,7 +3,41 @@
 We have **3 school weeks and 5 actual weeks** including the term holidays before your projects should be complete. This time will go quickly. It is essential you prioritise this work! We are now into the routine of individual meetings with each of you to ensure you are progressing well, with a group sharing session during the lesson where I share any reminders and tips. Don't forget that you should contact me for advice as soon as you need it.
 
 ### Top Tip!
-You are required to comment your code! Commenting contributes greatly to sustainability - one of the relevant implications - as it makes it easier to maintain your code. Imagine looking at your code a year from now. How would you begin to understand it?  I have found the most useful comments to be class level comments as they describe what each class does. Any programmer should be able to decode if/while for etc, but working out the overall purpose of a class is helped greatly by good commenting. An example is given below.
+You are required to comment your code! Commenting contributes greatly to sustainability - one of the relevant implications - as it makes it easier to maintain your code. Imagine looking at your code a year from now. How would you begin to understand it?  I have found the most useful comments to be class level comments as they describe what each class does. Any programmer should be able to decode if/while for etc, but working out the overall purpose of a class is helped greatly by good commenting. A few examples are given below.
+
+`//Admin Page`
+
+`// Voter Add `
+`//Admin Page has voter add section in the GUI where user can add a voter.`
+`//it collect the Username,Password,Firstname and lastName by textfield on the GUI.`
+`//it collect when the add button is pressed and put it in to a Text File in your Drive.`
+
+`//Jtable 1 and 2 to see voter username and password and to see who had voted.`
+`//When Load button is press it get data from textfile and output the data into Jtabel.`
+`//Jtabel 1 get it's data from voter.txt`
+`//Jtable 2 get it's data from already.txt`
+
+`// Result Section`
+`// When the winner button is pressed it calulate how many time the leader name has come up`
+`// and it collect the number and output the result to Jtable 3`
+
+`// Back Button`
+`// When it press it close the Admin Page and opens Login Page`
+
+and
+`/* MAIN CLASS`
+`Initiates the GUI and the books and borrowers arraylist. Automatically imports data from books.txt and borrowers.txt upon startup. `
+`Comprises of the primary functions: add books; edit books; remove books; search books; renew books; loan books; return books; reserve books;`
+    `add borrowers; edit borrowers; remove borrowers; search borrowers.`
+`Additional methods are included to improve clarity and eradicate duplicate code: displayBorrowerName(); displayBookInfo(); validIntTest(); validType().`
+`Upon the completion of each primary function, changes to data are automatically saved back to file.`
+`Additionally incorporates a real-time clock and clock functions to enable overdue related methods to be performed.`
+`*/`
+
+In general you should not do line level comments, unless something unexpected is going on. You can add method level comments if you wish.
+
+For those of you who are enthusiastic, you can use Java doc which can even generate HTML pages for your comments. [The Wikipedia page gives more details.](https://en.wikipedia.org/wiki/Javadoc)
+
 # Introduction
 ## 30 June 2022
 We have **4 school weeks and 6 actual weeks** including the term holidays before your projects should be complete. This time will go quickly. It is essential you prioritise this work! We are now into the routine of individual meetings with each of you to ensure you are progressing well, with a group sharing session during the lesson where I share any reminders and tips. Don't forget that you should contact me for advice as soon as you need it.
