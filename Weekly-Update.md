@@ -37,6 +37,8 @@ and
 `Additionally incorporates a real-time clock and clock functions to enable overdue related methods to be performed.`
 `*/`
 
+The block comment is a lot more user friendly!
+
 In general you should not do line level comments, unless something unexpected is going on. You can add method level comments if you wish.
 
 For those of you who are enthusiastic, you can use Java doc which can even generate HTML pages for your comments. [The Wikipedia page gives more details.](https://en.wikipedia.org/wiki/Javadoc)
