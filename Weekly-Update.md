@@ -24,7 +24,10 @@ You are required to comment your code! Commenting contributes greatly to sustain
 `// Back Button`
 `// When it press it close the Admin Page and opens Login Page`
 
+
 and
+
+
 `/* MAIN CLASS`
 `Initiates the GUI and the books and borrowers arraylist. Automatically imports data from books.txt and borrowers.txt upon startup. `
 `Comprises of the primary functions: add books; edit books; remove books; search books; renew books; loan books; return books; reserve books;`
