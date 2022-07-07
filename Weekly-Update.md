@@ -1,4 +1,10 @@
 # Introduction
+## 7 July 2022
+We have **3 school weeks and 5 actual weeks** including the term holidays before your projects should be complete. This time will go quickly. It is essential you prioritise this work! We are now into the routine of individual meetings with each of you to ensure you are progressing well, with a group sharing session during the lesson where I share any reminders and tips. Don't forget that you should contact me for advice as soon as you need it.
+
+### Top Tip!
+You are required to comment your code! Commenting contributes greatly to sustainability - one of the relevant implications - as it makes it easier to maintain your code. Imagine looking at your code a year from now. How would you begin to understand it?  I have found the most useful comments to be class level comments as they describe what each class does. Any programmer should be able to decode if/while for etc, but working out the overall purpose of a class is helped greatly by good commenting. An example is given below.
+# Introduction
 ## 30 June 2022
 We have **4 school weeks and 6 actual weeks** including the term holidays before your projects should be complete. This time will go quickly. It is essential you prioritise this work! We are now into the routine of individual meetings with each of you to ensure you are progressing well, with a group sharing session during the lesson where I share any reminders and tips. Don't forget that you should contact me for advice as soon as you need it.
 
