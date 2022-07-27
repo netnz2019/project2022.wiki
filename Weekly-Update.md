@@ -1,4 +1,16 @@
 # Introduction
+## 28 July 2022
+We have **2 school weeks and 2 actual weeks** including the term holidays before your projects should be complete. This time will go **quickly**. It is essential you prioritise this work! We are now into the routine of individual meetings with each of you to ensure you are progressing well, with a group sharing session during the lesson where I share any reminders and tips. Don't forget that you should contact me for advice as soon as you need it.
+
+I need 1:1 meetings with all of you asap next week. Due to meetings this is likely to be on any day apart from Monday.
+
+### Top Tip!
+This one is a reminder for a few things....
+* Boundary testing - get this right!
+* Relevant implications - remember these?
+* Log - keep those screenshots coming in
+* Comments - easier to do when a class is nearing completion
+
 ## 7 July 2022
 We have **3 school weeks and 5 actual weeks** including the term holidays before your projects should be complete. This time will go quickly. It is essential you prioritise this work! We are now into the routine of individual meetings with each of you to ensure you are progressing well, with a group sharing session during the lesson where I share any reminders and tips. Don't forget that you should contact me for advice as soon as you need it.
 
@@ -43,7 +55,7 @@ In general you should not do line level comments, unless something unexpected is
 
 For those of you who are enthusiastic, you can use Java doc which can even generate HTML pages for your comments. [The Wikipedia page gives more details.](https://en.wikipedia.org/wiki/Javadoc)
 
-# Introduction
+
 ## 30 June 2022
 We have **4 school weeks and 6 actual weeks** including the term holidays before your projects should be complete. This time will go quickly. It is essential you prioritise this work! We are now into the routine of individual meetings with each of you to ensure you are progressing well, with a group sharing session during the lesson where I share any reminders and tips. Don't forget that you should contact me for advice as soon as you need it.
 
