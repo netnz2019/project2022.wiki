@@ -3,7 +3,7 @@
 ## 4 August 2022
 We have **1 school week and 1 actual week** including the term holidays before your projects should be complete - **extension until the end of term will be granted**. This time will go **quickly**. It is essential you prioritise this work! We are now into the routine of individual meetings with each of you to ensure you are progressing well, with a group sharing session during the lesson where I share any reminders and tips. Don't forget that you should contact me for advice as soon as you need it.
 
-Externals
+**Externals**
 
 I have emailed your school about the external dates. They should be able to confirm this with you shortly. Please let me know the date of your DCAT as soon as you have it. I am trying for **Wednesday 26 or Thursday 27 October**.
 
