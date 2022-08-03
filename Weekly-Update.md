@@ -1,4 +1,15 @@
 # Introduction
+
+## 4 August 2022
+We have **1 school week and 1 actual week** including the term holidays before your projects should be complete - **extension until the end of term will be granted**. This time will go **quickly**. It is essential you prioritise this work! We are now into the routine of individual meetings with each of you to ensure you are progressing well, with a group sharing session during the lesson where I share any reminders and tips. Don't forget that you should contact me for advice as soon as you need it.
+
+
+### Top Tip!
+Once you have completed your project, book a meeting with me to show me how the completed program works. It is a chance for me to also check that the full assessment requirements have been met.
+
+* Make a short screencast of your program - include a 'talk-through' and also include the boundary testing.
+* Write a summary discussion of the tools you used and how they contributed towards a good/great outcome. For example - Netbeans - design GUI's, code. Github, code versioning, project management. For each thing - say what you used, what you used it for, how it helped contribute towards you project - any advantages and disadvantages would be good. This should be about 7-8 sentences in total.
+
 ## 28 July 2022
 We have **2 school weeks and 2 actual weeks** including the term holidays before your projects should be complete. This time will go **quickly**. It is essential you prioritise this work! We are now into the routine of individual meetings with each of you to ensure you are progressing well, with a group sharing session during the lesson where I share any reminders and tips. Don't forget that you should contact me for advice as soon as you need it.
 
