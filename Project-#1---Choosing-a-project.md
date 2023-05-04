@@ -16,6 +16,7 @@ A good project idea:
 In my experience, poor project ideas tend to be ones that are too complex, or with stakeholders that are difficult to get hold of or communicate with.
 
 ### For you to do:
+* Write a quick description of your project [in this spreadsheet.](https://docs.google.com/spreadsheets/d/1L7FKpJmnYfTsmjV1i-h9gRjJ5bCZ03IAVVXCM6AqwvQ/edit#gid=0)
 * In your Github site, create a new wiki page called Brief. In this page, outline the following:
 * who your stakeholders are
 * what the purpose of the programme is (quite a bit of detail needed here)
